@@ -1,0 +1,5 @@
+﻿  DemoDlg.cpp
+D:\XunaDi\test\XuanDi\Demo\Demo\DemoDlg.cpp(1181,13): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file '/DemoDlg.cpp')
+  
+  Demo.vcxproj -> D:\XunaDi\test\XuanDi\Demo\x64\Debug\Demo.exe

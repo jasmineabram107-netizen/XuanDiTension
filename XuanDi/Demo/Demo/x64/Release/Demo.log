@@ -1,0 +1,128 @@
+﻿  pch.cpp
+  Demo.cpp
+D:\XunaDi\XuanDi\Demo\Demo\Demo.cpp(89,25): warning C4566: character represented by universal-character-name '\u8B66' cannot be represented in the current code page (1252)
+  (compiling source file '/Demo.cpp')
+  
+D:\XunaDi\XuanDi\Demo\Demo\Demo.cpp(89,25): warning C4566: character represented by universal-character-name '\u544A' cannot be represented in the current code page (1252)
+  (compiling source file '/Demo.cpp')
+  
+D:\XunaDi\XuanDi\Demo\Demo\Demo.cpp(89,25): warning C4566: character represented by universal-character-name '\u5BF9' cannot be represented in the current code page (1252)
+  (compiling source file '/Demo.cpp')
+  
+D:\XunaDi\XuanDi\Demo\Demo\Demo.cpp(89,25): warning C4566: character represented by universal-character-name '\u8BDD' cannot be represented in the current code page (1252)
+  (compiling source file '/Demo.cpp')
+  
+D:\XunaDi\XuanDi\Demo\Demo\Demo.cpp(89,25): warning C4566: character represented by universal-character-name '\u6846' cannot be represented in the current code page (1252)
+  (compiling source file '/Demo.cpp')
+  
+D:\XunaDi\XuanDi\Demo\Demo\Demo.cpp(89,25): warning C4566: character represented by universal-character-name '\u521B' cannot be represented in the current code page (1252)
+  (compiling source file '/Demo.cpp')
+  
+D:\XunaDi\XuanDi\Demo\Demo\Demo.cpp(89,25): warning C4566: character represented by universal-character-name '\u5EFA' cannot be represented in the current code page (1252)
+  (compiling source file '/Demo.cpp')
+  
+D:\XunaDi\XuanDi\Demo\Demo\Demo.cpp(89,25): warning C4566: character represented by universal-character-name '\u5931' cannot be represented in the current code page (1252)
+  (compiling source file '/Demo.cpp')
+  
+D:\XunaDi\XuanDi\Demo\Demo\Demo.cpp(89,25): warning C4566: character represented by universal-character-name '\u8D25' cannot be represented in the current code page (1252)
+  (compiling source file '/Demo.cpp')
+  
+D:\XunaDi\XuanDi\Demo\Demo\Demo.cpp(89,25): warning C4566: character represented by universal-character-name '\uFF0C' cannot be represented in the current code page (1252)
+  (compiling source file '/Demo.cpp')
+  
+D:\XunaDi\XuanDi\Demo\Demo\Demo.cpp(89,25): warning C4566: character represented by universal-character-name '\u5E94' cannot be represented in the current code page (1252)
+  (compiling source file '/Demo.cpp')
+  
+D:\XunaDi\XuanDi\Demo\Demo\Demo.cpp(89,25): warning C4566: character represented by universal-character-name '\u7528' cannot be represented in the current code page (1252)
+  (compiling source file '/Demo.cpp')
+  
+D:\XunaDi\XuanDi\Demo\Demo\Demo.cpp(89,25): warning C4566: character represented by universal-character-name '\u7A0B' cannot be represented in the current code page (1252)
+  (compiling source file '/Demo.cpp')
+  
+D:\XunaDi\XuanDi\Demo\Demo\Demo.cpp(89,25): warning C4566: character represented by universal-character-name '\u5E8F' cannot be represented in the current code page (1252)
+  (compiling source file '/Demo.cpp')
+  
+D:\XunaDi\XuanDi\Demo\Demo\Demo.cpp(89,25): warning C4566: character represented by universal-character-name '\u5C06' cannot be represented in the current code page (1252)
+  (compiling source file '/Demo.cpp')
+  
+D:\XunaDi\XuanDi\Demo\Demo\Demo.cpp(89,25): warning C4566: character represented by universal-character-name '\u610F' cannot be represented in the current code page (1252)
+  (compiling source file '/Demo.cpp')
+  
+D:\XunaDi\XuanDi\Demo\Demo\Demo.cpp(89,25): warning C4566: character represented by universal-character-name '\u5916' cannot be represented in the current code page (1252)
+  (compiling source file '/Demo.cpp')
+  
+D:\XunaDi\XuanDi\Demo\Demo\Demo.cpp(89,25): warning C4566: character represented by universal-character-name '\u7EC8' cannot be represented in the current code page (1252)
+  (compiling source file '/Demo.cpp')
+  
+D:\XunaDi\XuanDi\Demo\Demo\Demo.cpp(89,25): warning C4566: character represented by universal-character-name '\u6B62' cannot be represented in the current code page (1252)
+  (compiling source file '/Demo.cpp')
+  
+D:\XunaDi\XuanDi\Demo\Demo\Demo.cpp(89,25): warning C4566: character represented by universal-character-name '\u3002' cannot be represented in the current code page (1252)
+  (compiling source file '/Demo.cpp')
+  
+D:\XunaDi\XuanDi\Demo\Demo\Demo.cpp(90,25): warning C4566: character represented by universal-character-name '\u8B66' cannot be represented in the current code page (1252)
+  (compiling source file '/Demo.cpp')
+  
+D:\XunaDi\XuanDi\Demo\Demo\Demo.cpp(90,25): warning C4566: character represented by universal-character-name '\u544A' cannot be represented in the current code page (1252)
+  (compiling source file '/Demo.cpp')
+  
+D:\XunaDi\XuanDi\Demo\Demo\Demo.cpp(90,25): warning C4566: character represented by universal-character-name '\u5982' cannot be represented in the current code page (1252)
+  (compiling source file '/Demo.cpp')
+  
+D:\XunaDi\XuanDi\Demo\Demo\Demo.cpp(90,25): warning C4566: character represented by universal-character-name '\u679C' cannot be represented in the current code page (1252)
+  (compiling source file '/Demo.cpp')
+  
+D:\XunaDi\XuanDi\Demo\Demo\Demo.cpp(90,25): warning C4566: character represented by universal-character-name '\u60A8' cannot be represented in the current code page (1252)
+  (compiling source file '/Demo.cpp')
+  
+D:\XunaDi\XuanDi\Demo\Demo\Demo.cpp(90,25): warning C4566: character represented by universal-character-name '\u5728' cannot be represented in the current code page (1252)
+  (compiling source file '/Demo.cpp')
+  
+D:\XunaDi\XuanDi\Demo\Demo\Demo.cpp(90,25): warning C4566: character represented by universal-character-name '\u5BF9' cannot be represented in the current code page (1252)
+  (compiling source file '/Demo.cpp')
+  
+D:\XunaDi\XuanDi\Demo\Demo\Demo.cpp(90,25): warning C4566: character represented by universal-character-name '\u8BDD' cannot be represented in the current code page (1252)
+  (compiling source file '/Demo.cpp')
+  
+D:\XunaDi\XuanDi\Demo\Demo\Demo.cpp(90,25): warning C4566: character represented by universal-character-name '\u6846' cannot be represented in the current code page (1252)
+  (compiling source file '/Demo.cpp')
+  
+D:\XunaDi\XuanDi\Demo\Demo\Demo.cpp(90,25): warning C4566: character represented by universal-character-name '\u4E0A' cannot be represented in the current code page (1252)
+  (compiling source file '/Demo.cpp')
+  
+D:\XunaDi\XuanDi\Demo\Demo\Demo.cpp(90,25): warning C4566: character represented by universal-character-name '\u4F7F' cannot be represented in the current code page (1252)
+  (compiling source file '/Demo.cpp')
+  
+D:\XunaDi\XuanDi\Demo\Demo\Demo.cpp(90,25): warning C4566: character represented by universal-character-name '\u7528' cannot be represented in the current code page (1252)
+  (compiling source file '/Demo.cpp')
+  
+D:\XunaDi\XuanDi\Demo\Demo\Demo.cpp(90,25): warning C4566: character represented by universal-character-name '\u63A7' cannot be represented in the current code page (1252)
+  (compiling source file '/Demo.cpp')
+  
+D:\XunaDi\XuanDi\Demo\Demo\Demo.cpp(90,25): warning C4566: character represented by universal-character-name '\u4EF6' cannot be represented in the current code page (1252)
+  (compiling source file '/Demo.cpp')
+  
+D:\XunaDi\XuanDi\Demo\Demo\Demo.cpp(90,25): warning C4566: character represented by universal-character-name '\uFF0C' cannot be represented in the current code page (1252)
+  (compiling source file '/Demo.cpp')
+  
+D:\XunaDi\XuanDi\Demo\Demo\Demo.cpp(90,25): warning C4566: character represented by universal-character-name '\u5219' cannot be represented in the current code page (1252)
+  (compiling source file '/Demo.cpp')
+  
+D:\XunaDi\XuanDi\Demo\Demo\Demo.cpp(90,25): warning C4566: character represented by universal-character-name '\u65E0' cannot be represented in the current code page (1252)
+  (compiling source file '/Demo.cpp')
+  
+D:\XunaDi\XuanDi\Demo\Demo\Demo.cpp(90,25): warning C4566: character represented by universal-character-name '\u6CD5' cannot be represented in the current code page (1252)
+  (compiling source file '/Demo.cpp')
+  
+D:\XunaDi\XuanDi\Demo\Demo\Demo.cpp(90,25): warning C4566: character represented by universal-character-name '\u3002' cannot be represented in the current code page (1252)
+  (compiling source file '/Demo.cpp')
+  
+  DemoDlg.cpp
+  YLE.cpp
+  YLE_dn.cpp
+  Generating code
+  909 of 922 functions (98.6%) were compiled, the rest were copied from previous compilation.
+    52 functions were new in current compilation
+    1 functions had inline decision re-evaluated but remain unchanged
+  Finished generating code
+  Demo.vcxproj -> D:\XunaDi\XuanDi\Demo\x64\Release\Demo.exe
